@@ -29,7 +29,7 @@
 <div align="center">
 
 <a href="https://github.com/RodolfoAlves32/team-campos">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=RodolfoAlves32&repo=team-campo&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=RodolfoAlves32&repo=teamcampos&theme=tokyonight&hide_border=true" />
 </a>
 
 </div>
