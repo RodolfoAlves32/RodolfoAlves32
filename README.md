@@ -1,17 +1,62 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" role="img" aria-label="Terminal animado">
-<defs><clipPath id="c0"><rect x="28" y="61" width="0" height="23"/></clipPath><clipPath id="c2"><rect x="28" y="117" width="0" height="23"/></clipPath><clipPath id="c4"><rect x="28" y="173" width="0" height="23"/></clipPath><clipPath id="c6"><rect x="28" y="229" width="0" height="23"/></clipPath>
-<linearGradient id="bar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2d333b"/><stop offset="1" stop-color="#22272e"/></linearGradient>
-</defs>
-<style>
-.t{font-family:'Fira Code','Cascadia Code',Consolas,Menlo,'Courier New',monospace;font-size:15px;fill:#adbac7}
-.p{fill:#57ab5a} .c{fill:#e6edf3}
-.cur{fill:#e6edf3;animation:blink 1s steps(1) infinite}
-@keyframes blink{50%{opacity:0}}
-@keyframes k0{0%,4.44%{width:0}10.00%,94%{width:76px}100%{width:0}}#c0 rect{animation:k0 18.0s steps(8) infinite}@keyframes k1{0%,11.11%{opacity:0}13.33%,94%{opacity:1}100%{opacity:0}}.o1{animation:k1 18.0s linear infinite;opacity:0}@keyframes k2{0%,17.78%{width:0}25.00%,94%{width:148px}100%{width:0}}#c2 rect{animation:k2 18.0s steps(16) infinite}@keyframes k3{0%,26.67%{opacity:0}28.89%,94%{opacity:1}100%{opacity:0}}.o3{animation:k3 18.0s linear infinite;opacity:0}@keyframes k4{0%,33.33%{width:0}43.33%,94%{width:202px}100%{width:0}}#c4 rect{animation:k4 18.0s steps(22) infinite}@keyframes k5{0%,44.44%{opacity:0}46.67%,94%{opacity:1}100%{opacity:0}}.o5{animation:k5 18.0s linear infinite;opacity:0}@keyframes k6{0%,51.67%{width:0}61.11%,94%{width:193px}100%{width:0}}#c6 rect{animation:k6 18.0s steps(21) infinite}@keyframes k7{0%,62.78%{opacity:0}64.44%,94%{opacity:1}100%{opacity:0}}.o7{animation:k7 18.0s linear infinite;opacity:0}@keyframes k8{0%,66.67%{opacity:0}68.33%,94%{opacity:1}100%{opacity:0}}.o8{animation:k8 18.0s linear infinite;opacity:0}@keyframes k9{0%,72.22%{opacity:0}72.78%,94%{opacity:1}100%{opacity:0}}.o9{animation:k9 18.0s linear infinite;opacity:0}
-</style>
-<rect x="1" y="1" width="758" height="328" rx="10" fill="#0d1117" stroke="#30363d"/>
-<path d="M1 11a10 10 0 0 1 10-10h738a10 10 0 0 1 10 10v26H1z" fill="url(#bar)"/>
-<circle cx="24" cy="19" r="6" fill="#ff5f56"/><circle cx="46" cy="19" r="6" fill="#ffbd2e"/><circle cx="68" cy="19" r="6" fill="#27c93f"/>
-<text x="380.0" y="24" text-anchor="middle" class="t" style="font-size:13px;fill:#768390">RodolfoAlves32@github: ~</text>
-<g clip-path="url(#c0)"><text x="28" y="76" class="t"><tspan class="p">$ </tspan><tspan class="c">whoami</tspan></text></g><text x="28" y="102" class="t o o1">Rodolfo Alves  |  desenvolvedor &amp; criador de projetos</text><g clip-path="url(#c2)"><text x="28" y="132" class="t"><tspan class="p">$ </tspan><tspan class="c">cat skills.txt</tspan></text></g><text x="28" y="158" class="t o o3">JavaScript  TypeScript  React  Node.js  Python  Git</text><g clip-path="url(#c4)"><text x="28" y="188" class="t"><tspan class="p">$ </tspan><tspan class="c">git log --oneline -1</tspan></text></g><text x="28" y="214" class="t o o5">a1b2c3d  Team Campo: preparando o deploy</text><g clip-path="url(#c6)"><text x="28" y="244" class="t"><tspan class="p">$ </tspan><tspan class="c">./deploy team-campo</tspan></text></g><text x="28" y="270" class="t o o7">[ok] build concluido</text><text x="28" y="294" class="t o o8">[ok] deploy em andamento...</text><g class="o9"><text x="28" y="324" class="t"><tspan class="p">$ </tspan></text><rect x="46.0" y="311" width="9" height="15" class="cur"/></g>
-</svg>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Olá,%20eu%20sou%20Rodolfo%20Alves&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Desenvolvedor%20•%20Criador%20de%20projetos&descAlignY=58&descSize=18" width="100%" />
+
+<div align="center"><img src="terminal.svg" width="720" alt="Terminal animado" /></div>
+
+<div align="center">
+
+<a href="https://github.com/RodolfoAlves32">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=900&color=36BCF7&center=true&vCenter=true&width=600&lines=Construindo+projetos+do+zero;Aprendendo+algo+novo+todo+dia;Team+Campo+%E2%80%94+em+fase+de+deploy+%F0%9F%9A%80;Vamos+conversar%3F" alt="Texto animado" />
+</a>
+
+<br/>
+
+![Visitas](https://komarev.com/ghpvc/?username=RodolfoAlves32&style=for-the-badge&color=blue)
+![Seguidores](https://img.shields.io/github/followers/RodolfoAlves32?style=for-the-badge&logo=github)
+
+</div>
+
+---
+
+## 🛠️ Tecnologias
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,python,git,github,docker,postgres&perline=11" />
+
+</div>
+
+## 🚀 Projeto em destaque
+
+<div align="center">
+
+<a href="https://github.com/RodolfoAlves32/team-campo">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=RodolfoAlves32&repo=team-campo&theme=tokyonight&hide_border=true" />
+</a>
+
+</div>
+
+## 📊 Estatísticas
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=RodolfoAlves32&show_icons=true&theme=tokyonight&hide_border=true" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RodolfoAlves32&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=RodolfoAlves32&theme=tokyonight&hide_border=true" />
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=RodolfoAlves32&theme=tokyo-night&hide_border=true&area=true" width="95%" />
+
+</div>
+
+## 🐍 Cobrinha das contribuições
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RodolfoAlves32/RodolfoAlves32/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RodolfoAlves32/RodolfoAlves32/output/github-contribution-grid-snake.svg" />
+  <img alt="Cobrinha comendo as contribuições" src="https://raw.githubusercontent.com/RodolfoAlves32/RodolfoAlves32/outp
