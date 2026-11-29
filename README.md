@@ -1,4 +1,7 @@
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Olá,%20eu%20sou%20Rodolfo%20Alves&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Desenvolvedor%20•%20Criador%20de%20projetos&descAlignY=58&descSize=18" width="100%" />
+
+<div align="center"><img src="terminal.svg" width="720" alt="Terminal animado" /></div>
 
 <div align="center">
 
@@ -28,8 +31,8 @@
 
 <div align="center">
 
-<a href="https://github.com/RodolfoAlves32/team-campos">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=RodolfoAlves32&repo=teamcampos&theme=tokyonight&hide_border=true" />
+<a href="https://github.com/RodolfoAlves32/team-campo">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=RodolfoAlves32&repo=team-campo&theme=tokyonight&hide_border=true" />
 </a>
 
 </div>
@@ -65,17 +68,3 @@
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=100&section=footer" width="100%" />
-<!--
-**RodolfoAlves32/RodolfoAlves32** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
